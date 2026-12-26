@@ -184,8 +184,8 @@ Excel, Google Sheets and Power BI dashboards, Python analysis, web scraping.<br>
 </td>
 <td width="50%" valign="top">
 
-**[Video editing](https://www.hamzaazeem.page/services#video)**<br>
-YouTube videos, Shorts, Reels and TikToks, gaming and stream highlights.<br>
+**[AI video editing](https://www.hamzaazeem.page/services#video)**<br>
+Video edits with Claude Code, podcast editing (audio and video), animated explainer videos.<br>
 <sub>`VID-01` to `VID-03`</sub>
 
 </td>
